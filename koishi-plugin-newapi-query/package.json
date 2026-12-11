@@ -1,0 +1,29 @@
+{
+  "name": "koishi-plugin-newapi-query",
+  "version": "1.0.0",
+  "description": "Official QQ bot (adapter-qq) query, moderation, and AI assistant plugin for new-api (balance, model status cards, rankings, error guides, top-up QR card, multimodal AI, keyword recall/mute/kick)",
+  "main": "src/index.js",
+  "private": true,
+  "scripts": {
+    "test": "node --test test/plugin.test.js"
+  },
+  "koishi": {
+    "description": {
+      "zh": "new-api QQ 官方机器人（adapter-qq）查询、群管与 AI 助手插件：用户绑定与额度卡片、模型状态卡片、使用排行榜、报错排查指南、充值铺子二维码卡片、多模态 AI 问答、群聊关键词撤回与禁言踢人群管"
+    },
+    "service": {
+      "required": [
+        "database",
+        "http"
+      ],
+      "optional": [
+        "puppeteer"
+      ]
+    }
+  },
+  "dependencies": {
+    "pngjs": "^7.0.0",
+    "qrcode": "^1.5.4",
+    "utif": "^3.1.0"
+  }
+}

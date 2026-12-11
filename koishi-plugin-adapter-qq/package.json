@@ -1,0 +1,31 @@
+{
+  "name": "koishi-plugin-adapter-qq",
+  "version": "4.14.1-custom.1",
+  "description": "Custom QQ Official Bot adapter for Koishi (based on @satorijs/adapter-qq@4.14.1 with group kick, mute add/update/all, recall error preservation, and welcome event_id fixes)",
+  "main": "lib/index.cjs",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test test/adapter.test.js"
+  },
+  "koishi": {
+    "browser": true,
+    "description": {
+      "en": "QQ Official Bot Adapter (Custom)",
+      "zh": "QQ 官方机器人适配器（定制版：支持群撤回、禁言、踢人、全量群消息与入群欢迎修复）"
+    },
+    "service": {
+      "implements": [
+        "adapter"
+      ]
+    }
+  },
+  "peerDependencies": {
+    "@satorijs/core": "^4.6.1",
+    "koishi": "^4.18.11"
+  },
+  "devDependencies": {
+    "@noble/ed25519": "^2.1.0",
+    "esbuild": "^0.25.0"
+  }
+}
